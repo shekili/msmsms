@@ -15,11 +15,11 @@ return [
     | API Base URLs
     |--------------------------------------------------------------------------
     */
-    'http_url'    => 'http://api.msm.az/sendsms',
-    'xml_url'     => 'https://api.msm.az/sendsms',
-    'status_url'  => 'https://api.msm.az/query/single',
-    'task_url'    => 'https://api.msm.az/query/task',
-    'balance_url' => 'https://api.msm.az/query/balance',
+    'http_url'    => 'http://v1.msm.az/sendsms',
+    'xml_url'     => 'https://v1.msm.az/sendsms',
+    'status_url'  => 'https://v1.msm.az/query/single',
+    'task_url'    => 'https://v1.msm.az/query/task',
+    'balance_url' => 'https://v1.msm.az/query/balance',
 
     /*
     |--------------------------------------------------------------------------
